@@ -13,7 +13,7 @@ I used SSH logs because brute-force login attempts are common in real systems, a
 
 ## Files
 
-```text
+```tex
 soc-log-detection-prototype/
 |-- config/
 |   `-- detection_rules.json
