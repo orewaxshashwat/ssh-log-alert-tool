@@ -2,7 +2,7 @@
 
 This is a small cybersecurity project I made for checking SSH login logs. The idea is simple: read an auth log file, look for failed login attempts, and create alerts when the same IP address keeps trying too many times.
 
-I used SSH logs because brute-force login attempts are common in real systems, and this is something a SOC analyst would normally monitor.
+I used SSH logs because brute-force login attempts are common in real systems, and this is something a SOC analyst would normally monito
 
 ## What it checks
 
